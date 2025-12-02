@@ -21,6 +21,12 @@ img {
 	display: block;
 }
 
+.about-img {
+    width: 380px;      
+    height: 220px;    
+    object-fit: cover; 
+    border-radius: 8px;
+}
 /* Style rules for mobile viewport */
 
 /* Style rule for header*/
